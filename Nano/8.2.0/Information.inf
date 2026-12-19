@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://www.nano-editor.org/
 DEPENDENCIES
-        @Utilities-Main:Texinfo>=7.0.3
+    @Utilities-Main:Texinfo>=7.0.3
