@@ -3,24 +3,24 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr      \
+        runConfigureCommand(arguments:  "--prefix=/usr      \
                                     --sysconfdir=/etc   \
                                     --enable-utf8       \
                                     --docdir=/usr/share/doc/nano-7.2",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end
