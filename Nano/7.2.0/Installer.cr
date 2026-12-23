@@ -3,11 +3,12 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr      \
-                                    --sysconfdir=/etc   \
-                                    --enable-utf8       \
-                                    --docdir=/usr/share/doc/nano-7.2",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr      \
+                                 --sysconfdir=/etc   \
+                                 --enable-utf8       \
+                                 --docdir=/usr/share/doc/nano-7.2",
+                     path: buildPath)
     end
     
     def build

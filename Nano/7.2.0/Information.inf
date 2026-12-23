@@ -10,3 +10,13 @@ WEBSITE
     https://www.nano-editor.org/
 DEPENDENCIES
     @Utilities-Main:Texinfo>=7.0.3
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --sysconfdir=/etc --enable-utf8 --docdir=/usr/share/doc/nano-7.2
+    phases: Configure
