@@ -1,7 +1,7 @@
 NAME
     Nano
 VERSION
-    7.2.0
+    8.2
 ARCHITECTURES
     x86_64
 DESCRIPTION
@@ -18,5 +18,5 @@ ALLOWEDLOCALTOOLS
     phases: Configure
 ALLOWEDARGUMENTS
     tool: Configure
-    sequence: --prefix=/usr --sysconfdir=/etc --enable-utf8 --docdir=/usr/share/doc/nano-7.2
+    sequence: --prefix=/usr --sysconfdir=/etc --enable-utf8 --docdir=/usr/share/doc/${versionName}
     phases: Configure
