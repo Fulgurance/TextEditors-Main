@@ -12,10 +12,15 @@ DEPENDENCIES
     @Utilities-Main:Texinfo>=7.0.3
 BUILDDEPENDENCIES
     @Utilities-Main:Texinfo>=7.0.3
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 ALLOWEDLOCALTOOLS
     name: Configure
